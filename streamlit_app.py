@@ -11,7 +11,7 @@ from dotenv import load_dotenv
 from google import genai
 
 # Load environment variables
-load_dotenv()
+# load_dotenv()
 
 # Initialize Google Gemini client
 @st.cache_resource
