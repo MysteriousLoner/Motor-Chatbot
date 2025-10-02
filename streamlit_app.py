@@ -7,7 +7,7 @@ using Google's Gemini AI model.
 import streamlit as st
 import chromadb
 import os
-from dotenv import load_dotenv
+# from dotenv import load_dotenv
 from google import genai
 
 # Load environment variables
